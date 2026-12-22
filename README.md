@@ -17,6 +17,9 @@ TypeRight is a Java-based spell checker and autocomplete system designed to help
 ## Project Structure:
 
 text
+## Project Structure
+
+```text
 TypeRight/
 │
 ├── README.md
@@ -36,6 +39,29 @@ TypeRight/
 │
 └── reports/
     └── Project_Report.pdf
+```
+
+## Git Commands
+
+```bash
+# Clone the repository
+git clone <repository-url>
+
+# Navigate to project folder
+cd TypeRight
+
+# Check file status
+git status
+
+# Add files
+git add .
+
+# Commit changes
+git commit -m "Update TypeRight project"
+
+# Push changes to GitHub
+git push origin main
+```
 
 ## Git Commands:
 
